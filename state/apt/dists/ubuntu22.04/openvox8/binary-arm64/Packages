@@ -2447,3 +2447,26 @@ Description: Vox Pupuli puppetdb
 License: Apache-2.0
 Vendor: Vox Pupuli <openvox@voxpupuli.org>
 Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter
+
+Package: openvox-server
+Architecture: all
+Version: 8.19.0-1+ubuntu22.04
+Priority: optional
+Section: utils
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 81779
+Depends: openjdk-21-jre-headless, bash, net-tools, adduser, procps, openvox-agent (>= 8.33.0), openvox-agent (<< 9.0.0~)
+Conflicts: puppetserver
+Replaces: puppetserver
+Filename: pool/openvox8/o/openvox-server/openvox-server_8.19.0-1+ubuntu22.04_all.deb
+Size: 70181520
+MD5sum: 437f4f7923a2d08173efaeb7fe90736d
+SHA1: 06d7173b5a775c2be0af699844eb038f2b59d557
+SHA256: 1f3ee7581336202f820a51745d9d27c1d0e18ce395f74fc464e43d367c6ef826
+SHA512: eba22d78d5456a2225cf276568fdb53c41530e9a083aeef9306b81910ba85f9d2f1711dbe0c6e2f355c67faef94846a0410ab37544ee4415d1f727ad2059fe1d
+Homepage: http://github.com/openvoxproject
+Description: Vox Pupuli puppetserver
+ Contains: OpenVox Server (org.openvoxproject/puppetserver 8.19.0,org.clojure/clojure 1.12.8,org.bouncycastle/bcpkix-jdk18on 1.87,org.openvoxproject/jruby-utils 5.6.0,org.openvoxproject/puppetserver 8.19.0,org.openvoxproject/trapperkeeper-webserver 12.2.0,org.openvoxproject/trapperkeeper-metrics 2.3.3)
+License: Apache-2.0
+Vendor: Vox Pupuli <openvox@voxpupuli.org>
+Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter

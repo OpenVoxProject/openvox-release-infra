@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: ubuntu22.04
 Components: openvox7 openvox8 openvox9
-Date: Tue, 08 Dec 2026 16:47:16 UTC
+Date: Tue, 08 Dec 2026 17:26:17 UTC
 Description: OpenVox ubuntu22.04 Repository
 Label: openvox-ubuntu22.04
 Origin: Vox Pupuli
@@ -15,10 +15,10 @@ MD5Sum:
  0c9cf9477a5a1cd54481b37e00229fb3             3815 openvox7/binary-amd64/Packages.gz
  57ed350738000a33a80de644e436d2e7            18444 openvox7/binary-arm64/Packages
  b2126de3c77559325f1d381ff7863e1f             3814 openvox7/binary-arm64/Packages.gz
- d158f6ac4d5c6378452e8607fbb9b3ba            96405 openvox8/binary-amd64/Packages
- 18eba2f46d431a23226798d618dcceba            17516 openvox8/binary-amd64/Packages.gz
- fa04330a9dc2c4607e10b01ded83bc0b            96405 openvox8/binary-arm64/Packages
- 1813a40634405366fa0b54b26648bd4b            17509 openvox8/binary-arm64/Packages.gz
+ e84c87c07f99e951ea4867924ecb5507            97662 openvox8/binary-amd64/Packages
+ 6d3caab28ea2930a1a11129232746e30            17725 openvox8/binary-amd64/Packages.gz
+ 25a1da26f7130b99f072edcd55672f6f            97662 openvox8/binary-arm64/Packages
+ 87a7bc8a64228bb330df7889f6a06c4e            17718 openvox8/binary-arm64/Packages.gz
  e0886d8ac0f758a2b13494040e3ca064            48296 openvox9/binary-amd64/Packages
  369c463aee61f9c7d69ff4463ce0fa0d             9558 openvox9/binary-amd64/Packages.gz
  045708ffde831fb916e608f0f13850e1            45075 openvox9/binary-arm64/Packages
@@ -28,10 +28,10 @@ SHA1:
  b1e3bfe2c4b7b4263856d0addc2d114544c4ceee             3815 openvox7/binary-amd64/Packages.gz
  670cb2992dba2421b934b376ab17786a99bd2268            18444 openvox7/binary-arm64/Packages
  f49e4be0fa60b18020f73ce1287d9c91f47aef54             3814 openvox7/binary-arm64/Packages.gz
- c6576e0a0411e917e5d67540e0c738aa099d00f9            96405 openvox8/binary-amd64/Packages
- 3fc9dc315eb1ee538b8b45b4538423d86d106222            17516 openvox8/binary-amd64/Packages.gz
- b13e414ee3c59b51a753c2737999225e55cc6869            96405 openvox8/binary-arm64/Packages
- b30611bf4d0f0b795a12aefe2be97627de360a6a            17509 openvox8/binary-arm64/Packages.gz
+ 3759162800425710a22311a2bf5c1b3dac2ec335            97662 openvox8/binary-amd64/Packages
+ ed716ee667cf2a1876c5869b88ae4aa50411bd4f            17725 openvox8/binary-amd64/Packages.gz
+ ed2c23002d30d3cd3e9da7a8ce90e706c06567c8            97662 openvox8/binary-arm64/Packages
+ d842e07240d729f577892b96f274f1bc56afadce            17718 openvox8/binary-arm64/Packages.gz
  f71bfd2ff362399cd7e5a2ce41bf7315eb237f7b            48296 openvox9/binary-amd64/Packages
  1df57b920d61f2eb72927d82e5509d4fd3b62ae0             9558 openvox9/binary-amd64/Packages.gz
  4b83c13c082c0e4db6d1e4ab719c99e83dc9d77c            45075 openvox9/binary-arm64/Packages
@@ -41,10 +41,10 @@ SHA256:
  e52ab050d69a7731a0788715e6d021671f8ca72586021397217a31eceddd10bb             3815 openvox7/binary-amd64/Packages.gz
  90db4d63d6bc175b330fba1eff9946887885fb080113ae4af6362a0addb432f6            18444 openvox7/binary-arm64/Packages
  5bad9551518c7f7fd5a5ed4d80cc8ea4ccbf213d89b7619dfd34b74e1f15f589             3814 openvox7/binary-arm64/Packages.gz
- c833152facd7317fbb0b08d2c25d890d035fe17b762e7202b22a4ae96524d51c            96405 openvox8/binary-amd64/Packages
- 7a1ad5e9a214e925dae54523144cd47d0ddcd6651dd37406849b03240c989899            17516 openvox8/binary-amd64/Packages.gz
- 6a25d0fd58c9652ab77a1d435f884c8ba03f1f0251f69ab880c7ef4c20893a9d            96405 openvox8/binary-arm64/Packages
- cfa10a0fc6f3ff0091ac3fd57f3350b9054d6cc6f0f80bdf388ff624fb76adc8            17509 openvox8/binary-arm64/Packages.gz
+ 9118bb2412fa35b0f4615c5ed98003f456f3350e093668e8844c63d4812a10f1            97662 openvox8/binary-amd64/Packages
+ 8490623c8f3f60ecf2f7268a4e4ca30233bf4da408f8ecbd175396441bb905a8            17725 openvox8/binary-amd64/Packages.gz
+ 5dd165f20537c1bd2d657ddfa9502a341a305c4bc0479af665d4f49bb77c013f            97662 openvox8/binary-arm64/Packages
+ 307a9a6164e9f4bc4bf66cbc24c29529e5fea21fc2e4e6a911269baec923fde2            17718 openvox8/binary-arm64/Packages.gz
  0011183fbad8778091cca936b560679f07b6f62417c9bf2d090fa1cdec873945            48296 openvox9/binary-amd64/Packages
  f086172c93b21fa875513e9dccf58942d6a7a0d6ec0676a04be7b19c707ee2d0             9558 openvox9/binary-amd64/Packages.gz
  d75c3724aeae3c6232dae78fd11917efdfb7df037dd4e1d2d60fc47c9abfb4d3            45075 openvox9/binary-arm64/Packages
@@ -54,22 +54,22 @@ SHA512:
  fc9fdd8d5bff22e0cc40d85acc72ae1609d7f79ed47a648577ba7b424963dc4e2b1ef220e789faf9fc1c233e345877c9793be1c2faf7d2c5d3e7fa68220a264d             3815 openvox7/binary-amd64/Packages.gz
  3e03a47fae84c99f805f425d18d4018ccec75bfad86bf0cb87bfe34136522f24bce1829ab0f4a72df53bd7b460802c0534dac1ea53e9e20e9f188b17f72d9396            18444 openvox7/binary-arm64/Packages
  acc9da4177af6f7281ab02525b740974767f5a89ec399cf5b9b2767eb991659aeb590fb102aa926cc182ebe602549473771b75e46d210bab34cf6ba0d9748b67             3814 openvox7/binary-arm64/Packages.gz
- 4db3d08ea002972289ee2c2b3fa3fccf1a593a066002fab6266ca8ed0727d4db38f2482dd4865845bb69737ab2bed83f23225d5fe4c6ed8831b8492fb462a712            96405 openvox8/binary-amd64/Packages
- d6f475953d37760b7895b18c25c29f006faebcbf0115643b148b40d6ffe77ba02d56f0dfb7a529631fac0f62c63ffd71f40deffc32862699708bfbb59e89f842            17516 openvox8/binary-amd64/Packages.gz
- 44d70eeaf5e6bf6796097a26112be686959547d7a512c7d543e1cf783013b851641ad73cea68da8a13aa6c41638eebf22b8efb90e383ca8561a8df64688b595b            96405 openvox8/binary-arm64/Packages
- 1bb83e571d0b3ea11988e730256e7d880da93c0de662e6ca41a0c728cff9abd4fcf05109f8659e6daf4164fc8d4b91346a125d150eef962d5b5d4319c4ab536e            17509 openvox8/binary-arm64/Packages.gz
+ b97a7a3dd98ae4968d0b435ed8f80f946c387b7dea58ff82b60d9c05372e327771822e80010dfe655f59d9a8eb9f9e0e31e73663652e7558cbad1039f346bd2d            97662 openvox8/binary-amd64/Packages
+ ff7753a4fa751fe3fd811a618a4aad9502a60485fb339cdd71ad9dd2a50868c2eb1767de260acb725cc7b98fd29ba2fddd42ae0f7ad62f0e889bdeb5b10774a2            17725 openvox8/binary-amd64/Packages.gz
+ ea658be84b99570f2a559b14884e96584a9a9bd049068409b7efc8217b0dfb607020fe50b5087b68166c6d62f64222df4922f921ff3a2ace5cf56d59118116bf            97662 openvox8/binary-arm64/Packages
+ 9a29780117f0013d2a11136660a47ebe96f20d785ab7367ba1c3e167bc6013b38162b6cf2728da4cf078c92e506ba965c7bc0910ebe65dc4c6908e5c1f83baad            17718 openvox8/binary-arm64/Packages.gz
  3677e11a9aa751f0a898ebd3426616aa11ab135b29ff318d3a76421f800e1cbdbcfb0ced34d0884a012e70e29363bfd8b3bf50d91b375d4e30de6a00dbb04930            48296 openvox9/binary-amd64/Packages
  c1eefa2d81cb489df4657f2d78c4b20a09f6a711795a4059543c28798b52f0b809f6430871bd3ee4fb6ae3380009c59d8b8fb5c7f13d20b34290c027bdacead2             9558 openvox9/binary-amd64/Packages.gz
  0df38fa0585dad467fb7de6180f13d94b301a60c4f67d1cf454bf038e3edaea0a2ec2dd0503b4039c03eeb97543e5830b8142996bb7b1578415c4d7865c23ad7            45075 openvox9/binary-arm64/Packages
  c80368de0ca31521f60284212ff7a9ac62f8c42b7bd44ddf4ac2f23c90a677a9a3253de6bbb743b5d2fdd84045311cf38b8b23780f7a82c7b6844592fdb56058             8938 openvox9/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQFKBAEBCgA0FiEEDiZCmYcAJBj5UT8qX7mZwtYv89kFAmsYNJQWHG9wZW52b3hA
-dm94cHVwdWxpLm9yZwAKCRBfuZnC1i/z2ZhcB/9ugkgD0tCkaJ5br10cRvg/nt8x
-Cl+XsCMG0ViRWctqKBey6af0nyQCziAqZnjUQMLZYTVND2iuQNyis46ZR+XRpYif
-ZuzqtC5A/lL8k0BaXWwh2yty8MN2IcFVdOjFzteF324vRWVzm3JdLVdHsWEiV3qP
-WvZHh+YmNId3a4DS1pflpUCp1zg3L1eoVzV9g+HHd6lbc56TBKHlSsExmp9ZQYYt
-BNl6Nwp5wR3fs7Dpar3hZ90+GnSsAOwyvCg8pkXXyJ1hVC7OtJGQTnOvYjsDNPUR
-gG5otNOu+BMJ8FkkRm6jgJCvuEkxlxUA/XquU1KHZSntFNBIv9iY4mtRNA6N
-=kwtY
+iQFKBAEBCgA0FiEEDiZCmYcAJBj5UT8qX7mZwtYv89kFAmsYPbkWHG9wZW52b3hA
+dm94cHVwdWxpLm9yZwAKCRBfuZnC1i/z2c4xCACfxbcCAO8p4Dtt1awaPuGfeULO
+vEXbVGfBIRyepV7ORk05bVq06pvICxk4u0zuWL45Lz4qPOakwORqU5+1r+E3rJUq
+SpJUc//eqGkQK074E5A2xnDxdPNFghbVOHJA7vKPpHxA9NAvUpMn4VlWSKVPYSqu
+/cFRGNbR7LtgEFjxqqqjwA+tH/K+XtZ1PXSTuZSlh6WZaaTuZtT0sIIh5sf+3FP1
+OTIm10Wp94MmwApb4yWs1CIpgc/mLXP6eOZ5T9kFmuydLSvf3u6Lsqwd4VzZk/2+
+7KVzaYNxNzECVok/uIeIPT7cVQ58BtBmaNJ4X2t/q/Isau2B8lUYFPR/8NwC
+=+2ig
 -----END PGP SIGNATURE-----
