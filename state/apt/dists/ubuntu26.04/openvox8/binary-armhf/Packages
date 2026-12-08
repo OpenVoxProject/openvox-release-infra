@@ -1302,3 +1302,48 @@ License: Apache-2.0
 Vendor: Vox Pupuli <openvox@voxpupuli.org>
 Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter
 
+Package: openvoxdb-termini
+Architecture: all
+Version: 8.19.0-1+ubuntu26.04
+Priority: optional
+Section: default
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 76
+Depends: openvox-agent
+Conflicts: puppetdb-termini
+Replaces: puppetdb-termini
+Filename: pool/openvox8/o/openvoxdb-termini/openvoxdb-termini_8.19.0-1+ubuntu26.04_all.deb
+Size: 22830
+MD5sum: 77a5a1a46b4a19410f90b4a13f8a0667
+SHA1: 183694fd75dd0cd71eac0ea8258e069bb7a81848
+SHA256: f9a8ba37f0ddc7fabbd72e05a9b5a78de031fe6beacdc69e0111cba326f8d1f0
+SHA512: 8850830de7c9298957c5cc65e53338ec2d71840927910db7948c6cc6913d626565bd042ec7630044fd6c7831a5ff43953d3600e5b92c67598267ca64378ca22f
+Homepage: http://github.com/openvoxproject
+Description: Termini for puppetdb
+ Contains terminus for:puppetdb (version 8.19.0)
+License: Apache-2.0
+Vendor: Vox Pupuli <openvox@voxpupuli.org>
+
+Package: openvoxdb
+Architecture: all
+Version: 8.19.0-1+ubuntu26.04
+Priority: optional
+Section: utils
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 69678
+Depends: openjdk-21-jre-headless, bash, net-tools, adduser, procps, openvox-agent (>= 8.33.0), openvox-agent (<< 9.0.0~)
+Conflicts: puppetdb
+Replaces: puppetdb
+Filename: pool/openvox8/o/openvoxdb/openvoxdb_8.19.0-1+ubuntu26.04_all.deb
+Size: 63427116
+MD5sum: fb1d2c96e694fa5a67bc2dfbe78f58ca
+SHA1: 18f96010aeeb6193c1d3752c4518d9b04d7a6421
+SHA256: eba4034eb610ba9eb668776031d6f7ff2f77a971cb15be7e281ef18c678b731e
+SHA512: 62a1df5ec0db288a1079fbaaf2a9acfac8cdc0c33d98239e784fbc90058997b8f0a53abb92d0d72693281ee220323525c3f40b7a0e50c25bfaee13f807f9b2d3
+Homepage: http://github.com/openvoxproject
+Description: Vox Pupuli puppetdb
+ Contains: OpenVox-integrated catalog and fact storage (org.openvoxproject/puppetdb 8.19.0,org.bouncycastle/bcpkix-jdk18on 1.87,org.clojure/clojure 1.12.8,org.openvoxproject/puppetdb 8.19.0)
+License: Apache-2.0
+Vendor: Vox Pupuli <openvox@voxpupuli.org>
+Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter
+

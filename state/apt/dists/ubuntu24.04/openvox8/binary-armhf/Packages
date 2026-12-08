@@ -1301,3 +1301,48 @@ Description: Vox Pupuli puppetserver
 License: Apache-2.0
 Vendor: Vox Pupuli <openvox@voxpupuli.org>
 Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter
+
+Package: openvoxdb-termini
+Architecture: all
+Version: 8.19.0-1+ubuntu24.04
+Priority: optional
+Section: default
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 76
+Depends: openvox-agent
+Conflicts: puppetdb-termini
+Replaces: puppetdb-termini
+Filename: pool/openvox8/o/openvoxdb-termini/openvoxdb-termini_8.19.0-1+ubuntu24.04_all.deb
+Size: 22834
+MD5sum: fad104a5161f4c3d6944d4b5f2edfd0a
+SHA1: 08fcd278aab91adc572bd3539ece2dbc93bd44b2
+SHA256: 480cf4350d598930186b1b4a794a2a78342cb05bb137b4273b7dd5a4beea63e5
+SHA512: 9ec616c3041ba64844a92beb10f1db4b84fb119b0d315bcd158ff9666c8d16af619a38abc0e1edc74a509520010c86c8c589fab406ce5712acf3f85be3fe020b
+Homepage: http://github.com/openvoxproject
+Description: Termini for puppetdb
+ Contains terminus for:puppetdb (version 8.19.0)
+License: Apache-2.0
+Vendor: Vox Pupuli <openvox@voxpupuli.org>
+
+Package: openvoxdb
+Architecture: all
+Version: 8.19.0-1+ubuntu24.04
+Priority: optional
+Section: utils
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 69678
+Depends: openjdk-21-jre-headless, bash, net-tools, adduser, procps, openvox-agent (>= 8.33.0), openvox-agent (<< 9.0.0~)
+Conflicts: puppetdb
+Replaces: puppetdb
+Filename: pool/openvox8/o/openvoxdb/openvoxdb_8.19.0-1+ubuntu24.04_all.deb
+Size: 63427142
+MD5sum: 3e91de3056c64f757d11280f92f4d5be
+SHA1: 38835be434ec562a7acfda51cdfe70f4df6e69b5
+SHA256: f928d1d73d5b5c25cba0e256c86438b9b6ce3010d510fc63a3d0a1fbca30d3a7
+SHA512: 86759fc7f4b066f3a6289059c50157a6c5afffbdfe42fbc7143d859bf472c6f32b21913215b0aa53a1306881be231094c454b55e13e6191ee95bc78548e80ac1
+Homepage: http://github.com/openvoxproject
+Description: Vox Pupuli puppetdb
+ Contains: OpenVox-integrated catalog and fact storage (org.openvoxproject/puppetdb 8.19.0,org.bouncycastle/bcpkix-jdk18on 1.87,org.clojure/clojure 1.12.8,org.openvoxproject/puppetdb 8.19.0)
+License: Apache-2.0
+Vendor: Vox Pupuli <openvox@voxpupuli.org>
+Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter

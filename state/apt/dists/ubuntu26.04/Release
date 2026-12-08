@@ -1,19 +1,19 @@
 Architectures: amd64 arm64 armhf
 Codename: ubuntu26.04
 Components: openvox8 openvox9
-Date: Tue, 08 Dec 2026 17:26:18 UTC
+Date: Tue, 08 Dec 2026 18:53:56 UTC
 Description: OpenVox ubuntu26.04 Repository
 Label: openvox-ubuntu26.04
 Origin: Vox Pupuli
 Suite: stable
 Version: 26.04
 MD5Sum:
- 6ca665c30a8ac26c0844dffcc5ea4c62            52655 openvox8/binary-amd64/Packages
- 19bdf765c7abbc62f558c63e59a0a772            10204 openvox8/binary-amd64/Packages.gz
- 32ac11ff414e3f350eb91bcdb940328b            52655 openvox8/binary-arm64/Packages
- 22dbbcfe63a72a1046e28ad211d9201d            10209 openvox8/binary-arm64/Packages.gz
- 539be18054ac33618882ad65e190cb6e            52655 openvox8/binary-armhf/Packages
- 18e5442dcfd91c0c01f80293be85063e            10208 openvox8/binary-armhf/Packages.gz
+ 509e354189665360c53f89f23d4858c2            54618 openvox8/binary-amd64/Packages
+ 88125337e47aa6ea9106e33b364b8e36            10592 openvox8/binary-amd64/Packages.gz
+ e4747f1d1a6df534290cfe56fc146b9b            54618 openvox8/binary-arm64/Packages
+ 0af6e54268c851348dac1e446cc41eda            10603 openvox8/binary-arm64/Packages.gz
+ ce7c40c8833798024a03301575ff5319            54618 openvox8/binary-armhf/Packages
+ 913162e31edb5df10cdc864b4e5fc574            10594 openvox8/binary-armhf/Packages.gz
  51563b0c0a8969c326132ec5810de875            48297 openvox9/binary-amd64/Packages
  98ccb1cce237d62d85428ffd268c599e             9561 openvox9/binary-amd64/Packages.gz
  2adba6f14ce4fb7cbeeb885a88beba08            45089 openvox9/binary-arm64/Packages
@@ -21,12 +21,12 @@ MD5Sum:
  c01b2b4ffe1753d46131e4f2ea5467ba            48297 openvox9/binary-armhf/Packages
  4b91c30e556695442ecf09d01e8193ed             9557 openvox9/binary-armhf/Packages.gz
 SHA1:
- 3b96a6bd36f65140ad370e02d77f68b7a001e793            52655 openvox8/binary-amd64/Packages
- 632e6aeb76042bf72282a8305879a0f40a94c9ac            10204 openvox8/binary-amd64/Packages.gz
- 03695561726e362b5ad6757da476676e442b27ca            52655 openvox8/binary-arm64/Packages
- d7a0d87f34a40371c939ba4a642435ffb41ab80a            10209 openvox8/binary-arm64/Packages.gz
- 6008b894824006d8e10e410f36e0aeb454508151            52655 openvox8/binary-armhf/Packages
- 5e1383c838621b803b2cf59e2761883662943356            10208 openvox8/binary-armhf/Packages.gz
+ 15130a9881e42697b63c66fb9257f46463d22ac0            54618 openvox8/binary-amd64/Packages
+ ba0cd3cc91894ee80b9d52e4528741052d617302            10592 openvox8/binary-amd64/Packages.gz
+ 44ef8cda2bd99c3517deadc7029c68681607e57c            54618 openvox8/binary-arm64/Packages
+ 428c5c93acce870ac17885344393e3226917d452            10603 openvox8/binary-arm64/Packages.gz
+ da22f6dcce1d378c226412e7faa64ef76820b511            54618 openvox8/binary-armhf/Packages
+ 1a6f49f8c52460e3454e7e383542a368d5d85b21            10594 openvox8/binary-armhf/Packages.gz
  e3571a64520dff3124f6ff5f8503bf2867e0ef95            48297 openvox9/binary-amd64/Packages
  2ef8c455339cd35613d648dc1c66573e7585360f             9561 openvox9/binary-amd64/Packages.gz
  95b221471449e9a29b028058026ac4db9497d0a3            45089 openvox9/binary-arm64/Packages
@@ -34,12 +34,12 @@ SHA1:
  b11a8ec628d33cb083fbbdd57c8c1aee641e90b5            48297 openvox9/binary-armhf/Packages
  0f8f0f2010eda903ff3e5bc3c9d53098bf153016             9557 openvox9/binary-armhf/Packages.gz
 SHA256:
- fcf303fa2e8c8e7f2173dd18a29a386feb2987ab06ae38b38451c1c7942a3b8a            52655 openvox8/binary-amd64/Packages
- 3bed3a634baaaf48c78950781639104f1fb0272d2928c791a77b9a768914ad6f            10204 openvox8/binary-amd64/Packages.gz
- 19a783700e9baf391e0951c151ba727b0c7cc4db3d87e29d957f550f8bbe1356            52655 openvox8/binary-arm64/Packages
- 8a7fde35117f02ce8c6894a004e7e7c09a33a9c328f4d4c965bd13d2e1a9c79a            10209 openvox8/binary-arm64/Packages.gz
- bcc83d6807b227a144e25ebe4eb9c02a73803aa2f3d065a971cc4c7fc411048d            52655 openvox8/binary-armhf/Packages
- c17ba9e60dce1814704584a1faa1800c3f7652adcaa61dd1c608439643379d39            10208 openvox8/binary-armhf/Packages.gz
+ 356a337a0a318fa58ddb2a402a1230cc183d1ba5406808f70da94397b239c3da            54618 openvox8/binary-amd64/Packages
+ 351e15b0598c103b6c72580368b25c22757bda9c38a5f770a4c760df32fb8bb1            10592 openvox8/binary-amd64/Packages.gz
+ d27151b50902507edd91128c4b9dedb90d9082531b77ac089a585824adddee13            54618 openvox8/binary-arm64/Packages
+ d8680dbe4ab81623b9d10e814c4c5d168f10050cfbcd42e96a6fd9f6ba421a34            10603 openvox8/binary-arm64/Packages.gz
+ 4c542bc085904cd7217cc974c4b4533e1b219efefd2c0e1b1a05d94f5522b06a            54618 openvox8/binary-armhf/Packages
+ 7c5f06e5cb0aafcaf7c893578f0597dd434fe60a69e6c0abfe50520ba93ebb84            10594 openvox8/binary-armhf/Packages.gz
  57b47169fd076eeed6618dd60f1af6d07b4417d05406c5ceb401b023a7dae91a            48297 openvox9/binary-amd64/Packages
  b5e7cdb6e3198b1bf37faaf9479e207d2a244c6fbdacbeaa9a524f3a12b57104             9561 openvox9/binary-amd64/Packages.gz
  3092a613238a4b75b2e694c1db6c224b8102064c4d00d697d354fbc13c3ef219            45089 openvox9/binary-arm64/Packages
@@ -47,12 +47,12 @@ SHA256:
  422aaf27837079ced9846f3c2f13e1a8fbf8864bfdebcdebb4d35a36d4abd34b            48297 openvox9/binary-armhf/Packages
  a35f0d92da42323966af57411c7501db18b49fd28604d78b3e4a59184883a520             9557 openvox9/binary-armhf/Packages.gz
 SHA512:
- 29fae7deda1368c01249e3dad2d81a5aa2591477a12cce7ef370f1aba27ab3a9ade670f6abfbc8fff60a8c4de3b7989453c899bad133979b6878179807cefb9c            52655 openvox8/binary-amd64/Packages
- 2cc0c105245094f6261fa2b747fd9a680a44bc64370c8e76341e985812806c402967e4561df537310716f57d0cc43440ec5aa46eccd01954454433328233663c            10204 openvox8/binary-amd64/Packages.gz
- 2094e29425d32dd3ba6d13d6bc1c2f5e31b8ddf495c97f7638c34ff2df2cbf0f81766acae9e48ab55743e3b7b1988481b734322c4a5266bf17ad224a31c544a5            52655 openvox8/binary-arm64/Packages
- 7d14af7806aaf98cb249ec263b23fa70f689eeb97c6356581946ec9cac3067712e5dcbd8be466f8a5507ceca19f60633e7c68c1698c943294dbe0664053c1745            10209 openvox8/binary-arm64/Packages.gz
- 52c935b803d83cb6427cb90dbd7721aa0f3383efaa177accd341aa8ffd2f41a3b5d9f576fcf088a706e914b42fabbab8263c6b78ef84ef661a7fd045212dbc50            52655 openvox8/binary-armhf/Packages
- a3107b49e628d062532c6fb00763f035d74ccf8bbb542b448affc3d53dcb67c5ff93a8e98583650b0bdf782998ece040610e5068f307253f1396bae6417bd618            10208 openvox8/binary-armhf/Packages.gz
+ f3e81291d6980322e508fbe486c89ab94a022127982b7b53af9e1179b671a01858ddee2096fa21df53ac072b3528520000429bd95fdfedb16c8bb479977cc1ae            54618 openvox8/binary-amd64/Packages
+ 288d969ecf8da42d08a6c7f88927720796abe9f082eca6ba5f06e58597ee8dbf415a04937df2e5131bf58f0b26f91ddae3e6577d2f93b6c7e5d71dc83513374c            10592 openvox8/binary-amd64/Packages.gz
+ 77b77f0d351c803fae4cf943f9513a1b8ba89fac5f816d657207676fb36a1c34edef6e130baa71b348da0d51fe96d4eec8508a539d335ca04b263a2ab5307bac            54618 openvox8/binary-arm64/Packages
+ 317fc14e497eb7f33176b21e55c8a7fa4e57fa39ebcef54a6507e5b92be4d9435ec0f487b3d63cbfff9a569b60470df0e0945657c184a3fb0c10162f5759c5b1            10603 openvox8/binary-arm64/Packages.gz
+ 5725cb9e0a92fd0c26e8aec695fc623dd5ed382a2dde70f891cf8db2d78459841f336ec2e94c3519b23b8fbbac36545f72ab7db108bf1eac65b58db992dbe3ac            54618 openvox8/binary-armhf/Packages
+ 7f784bb8dc5bdacd8afa097e1c47e1a51b64bddd16c3a500de3575902109171411a4850b2b71a67882b81ae2df405111ea3ba69a5a808eac5165c6a34a14a5c1            10594 openvox8/binary-armhf/Packages.gz
  7c0d056658d9d5968f5a6126114ad3113b42b73772a7c399e2b64138e9f53f48b2e594295f0f51fec9a6d592d9c638ecfdb1cc0d8e66404023f3dbb21c51e4d5            48297 openvox9/binary-amd64/Packages
  10d62024b583f68e0fc469fba649c9188a4c5a68c34a61667bdc5d00c5a7f2e8e45a41c1af7f846f72ddcf3234371325240af0ac1c5c112af12675d03dcc2597             9561 openvox9/binary-amd64/Packages.gz
  0efd3a8de5990ab32f2138f7f649bc633970778bc4edd81eeddfed57d197de714f80d810d9fb2bb7fc03b34a1212315e0859c0b721159d0f6066cbf8a201fdf3            45089 openvox9/binary-arm64/Packages
