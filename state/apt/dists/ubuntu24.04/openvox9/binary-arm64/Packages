@@ -1140,3 +1140,44 @@ Description: Vox Pupuli puppetdb
 License: Apache-2.0
 Vendor: Vox Pupuli <openvox@voxpupuli.org>
 Build-Depends: cdbs, bc, mawk, lsb-release, ruby | ruby-interpreter
+
+Package: openvox-agent
+Architecture: arm64
+Version: 9.6.0-1+ubuntu24.04
+Priority: optional
+Section: admin
+Maintainer: Vox Pupuli <openvox@voxpupuli.org>
+Installed-Size: 101936
+Provides: puppet-agent (= 9.6.0)
+Depends: findutils, tar
+Conflicts: puppet-agent
+Breaks: puppet-agent (<< 10)
+Replaces: puppet-agent (<< 10)
+Filename: pool/openvox9/o/openvox-agent/openvox-agent_9.6.0-1+ubuntu24.04_arm64.deb
+Size: 31235908
+MD5sum: 45aa8ee596186b45e48418869544888f
+SHA1: 3b4f5ca15765b82c813e0abde2039ace7871a918
+SHA256: 505f75325a01a205296dbe924932f5e1e7a2f0d9c37e472a4d94deafa49e34d3
+SHA512: 33a796aa7ccd597d6f6044fbcc51c75509c28c5d9e77a420c568347c53c8a99b328df83bef2ac727295cd9d6772dbe81231f8f5bcafb9d42fbdb46fa279740fa
+Homepage: https://voxpupuli.org
+Description: The OpenVox Agent package contains all of the elements needed to run the agent, including ruby and openfact.
+ .
+ Contains the following components:
+ cleanup
+ execution_wrapper
+ module-puppetlabs-augeas_core v2.0.1
+ module-puppetlabs-cron_core v2.0.2
+ module-puppetlabs-host_core v2.0.1
+ module-puppetlabs-mount_core v1.3.0
+ module-puppetlabs-scheduled_task v5.0.0
+ module-puppetlabs-selinux_core v2.0.1
+ module-puppetlabs-sshkeys_core v3.0.2
+ module-puppetlabs-yumrepo_core v3.0.1
+ module-puppetlabs-zfs_core v2.0.1
+ openfact 6.3.0
+ powershell_shim
+ puppet 9.6.0
+ puppet-resource_api v2.0.1
+ puppet-runtime 2026.12.21.1
+ shellpath 2023-02-15
+ wrapper-script
